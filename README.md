@@ -1,0 +1,25 @@
+# Tesla Stock Price Predictor
+
+## Overview
+This project predicts Tesla stock closing prices using Machine Learning (Linear Regression).
+
+## Features
+- Data Analysis using Pandas
+- Data Visualization using Matplotlib
+- Stock Price Prediction
+- User Input Prediction
+- Model Saving using Joblib
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-Learn
+
+## Model Performance
+- Mean Absolute Error: 1.55
+- R² Score: 0.9993
+
+## Author
+Tanushka Umesh Mathurkar
