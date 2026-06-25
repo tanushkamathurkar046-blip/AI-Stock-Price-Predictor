@@ -21,5 +21,9 @@ This project predicts Tesla stock closing prices using Machine Learning (Linear 
 - Mean Absolute Error: 1.55
 - R² Score: 0.9993
 
+## Output
+
+![Stock Prediction](actual_vs_predicted.png)
+
 ## Author
 Tanushka Umesh Mathurkar
