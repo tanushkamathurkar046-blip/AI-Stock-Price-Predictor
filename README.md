@@ -25,5 +25,11 @@ This project predicts Tesla stock closing prices using Machine Learning (Linear 
 
 ![Stock Prediction](actual_vs_predicted.png)
 
-## Author
-Tanushka Umesh Mathurkar
+## Developed by Tanushka Mathurkar
+
+Technologies Used:
+• Python
+• Pandas
+• NumPy
+• Scikit-Learn
+• Matplotlib
